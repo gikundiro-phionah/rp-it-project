@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+.welcome{
+    position: absolute;
+    top: 10px;
+    left: 10px
+}
+a{
+    text-decoration: none;
+}
+.top-head-text{
+    background-color: #E1D821;
+    height: 45px;
+    position: relative;
+
+
+}
+.topmenu{
+    display: flex;
+    background-color: #31862D;
+    height: 35px;
+    font-size: 13px;
+    padding-left: 40px;
+    float: right;
+    margin-top: 5px;
+    align-items: center;
+    width: 65%;
+    justify-content: flex-end;
+    position: absolute;
+    right: 0;
+    top: 5px;
+  
+    
+}
+.topmenu a{
+   color: white;
+   padding: 0 10px;
+     border-right: 2px solid white;
+}
+.topmenu a:hover{
+   color: black;
+
+   
+}
+
+.menu{
+    float: right;
+    padding-top: 40px;
+    height: 70px;
+
+}
+.menu a{
+     padding: 5px;
+   color: rgb(57, 55, 55);
+   
+  
+}
+.menu a:hover{
+   color: black;
+}
